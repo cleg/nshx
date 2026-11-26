@@ -1,0 +1,4 @@
+interface:
+  display_name: "NSHX"
+  short_description: "Build native macOS windows with TSX"
+  default_prompt: "Use $nshx to create a small native macOS window for this task."
